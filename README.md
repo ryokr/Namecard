@@ -7,8 +7,12 @@
 <!-- DAILY-CARD-END -->
 
 <!-- GALLERY-START -->
+
+---
+
 <details open>
-<summary><strong>✦  Namecards/Achievement</strong> (65)</summary>
+<summary><h2>✦  Namecards/Achievement (65)</h2></summary>
+<br />
 
 <table>
   <tr>
@@ -123,9 +127,14 @@
   </tr>
 </table>
 </details>
+<br />
+
+
+---
 
 <details open>
-<summary><strong>✦  Namecards/Battle Pass</strong> (51)</summary>
+<summary><h2>✦  Namecards/Battle Pass (51)</h2></summary>
+<br />
 
 <table>
   <tr>
@@ -215,9 +224,14 @@
   </tr>
 </table>
 </details>
+<br />
+
+
+---
 
 <details open>
-<summary><strong>✦  Namecards/Character</strong> (111)</summary>
+<summary><h2>✦  Namecards/Character (111)</h2></summary>
+<br />
 
 <table>
   <tr>
@@ -407,9 +421,14 @@
   </tr>
 </table>
 </details>
+<br />
+
+
+---
 
 <details open>
-<summary><strong>✦  Namecards/Event</strong> (20)</summary>
+<summary><h2>✦  Namecards/Event (20)</h2></summary>
+<br />
 
 <table>
   <tr>
@@ -449,9 +468,14 @@
   </tr>
 </table>
 </details>
+<br />
+
+
+---
 
 <details open>
-<summary><strong>✦  Namecards/Offering</strong> (10)</summary>
+<summary><h2>✦  Namecards/Offering (10)</h2></summary>
+<br />
 
 <table>
   <tr>
@@ -476,9 +500,14 @@
   </tr>
 </table>
 </details>
+<br />
+
+
+---
 
 <details open>
-<summary><strong>✦  Namecards/Reputation</strong> (12)</summary>
+<summary><h2>✦  Namecards/Reputation (12)</h2></summary>
+<br />
 
 <table>
   <tr>
@@ -503,9 +532,14 @@
   </tr>
 </table>
 </details>
+<br />
+
+
+---
 
 <details open>
-<summary><strong>✦  Root</strong> (1)</summary>
+<summary><h2>✦  Root (1)</h2></summary>
+<br />
 
 <table>
   <tr>
@@ -515,5 +549,6 @@
   </tr>
 </table>
 </details>
+<br />
 
 <!-- GALLERY-END -->
